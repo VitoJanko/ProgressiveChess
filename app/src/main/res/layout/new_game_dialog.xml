@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical"
+    >
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:padding="10dp"
+        android:layout_marginLeft="10dp"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:textSize="18sp"
+            android:text="Opponent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="10dp"
+            android:id="@+id/opponent" />
+
+        <RadioGroup
+            android:weightSum="2"
+            android:orientation='horizontal'
+            android:id="@+id/radio_opponent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" >
+
+
+        <RadioButton
+            android:layout_weight="1"
+            android:text="AI"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/opp1" />
+
+        <RadioButton
+            android:layout_weight="1"
+            android:text="Human"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/opp2" />
+
+        </RadioGroup>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:weightSum="2">
+
+        <LinearLayout
+            android:padding="10dp"
+            android:layout_marginLeft="10dp"
+            android:orientation="vertical"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:weightSum="4"
+            android:id="@+id/Difficulty">
+
+            <TextView
+                android:textSize="18sp"
+                android:layout_weight="1"
+                android:text="Difficulty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="10dp"
+                android:id="@+id/difficulty_title" />
+
+            <RadioGroup
+                android:layout_weight="3"
+                android:weightSum="3"
+                android:id="@+id/radio_difficulty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" >
+
+
+            <RadioButton
+                android:layout_weight="1"
+                android:text="Easy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/radioButton" />
+
+            <RadioButton
+                android:layout_weight="1"
+                android:text="Medium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/radioButton2" />
+
+            <RadioButton
+                android:layout_weight="1"
+                android:text="Hard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/radioButton3" />
+            </RadioGroup>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:padding="10dp"
+            android:orientation="vertical"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:weightSum="3"
+            android:id="@+id/Color">
+
+            <TextView
+                android:textSize="18sp"
+                android:layout_weight="1"
+                android:text="Color"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="10dp"
+                android:id="@+id/color_title" />
+
+            <RadioGroup
+                android:layout_weight="2"
+                android:weightSum="2"
+                android:id="@+id/radio_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" >
+
+                <RadioButton
+                    android:layout_weight="1"
+                    android:text="White"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/radioButtona" />
+
+                <RadioButton
+                    android:layout_weight="1"
+                    android:text="Black"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/radioButton2a" />
+            </RadioGroup>
+
+
+
+        </LinearLayout>
+    </LinearLayout>
+
+
+</LinearLayout>
